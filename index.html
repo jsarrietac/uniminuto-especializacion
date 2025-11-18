@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Despliegue Web Moderno | Proyecto Final</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="background-gradient"></div>
+    <div class="grid-overlay"></div>
+
+    <header class="header">
+        <nav class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-icon">⚡</span>
+                <span>DeployPro</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#hero">Inicio</a></li>
+                <li><a href="#proceso">Proceso</a></li>
+                <li><a href="#tecnologias">Stack</a></li>
+                <li><a href="#" class="nav-cta" data-modal-id="modal-biblio">Referencias</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero">
+            <div class="hero-content">
+                <div class="hero-badge">🚀 Proyecto de Postgrado UNIMINUTO</div>
+                <h1 class="hero-title">
+                    Despliegue de Aplicaciones
+                    <span class="gradient-text">Web Modernas</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Análisis comparativo de plataformas de hosting y guía práctica para llevar aplicaciones 
+                    desde el desarrollo local hasta producción global con las mejores prácticas de DevOps.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#proceso" class="btn-primary">
+                        Ver Metodología
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                    <a href="#" class="btn-secondary" data-modal-id="modal-biblio">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M10 3V17M10 3L6 7M10 3L14 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        Documentación
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Process Section -->
+        <section id="proceso" class="process-section">
+            <div class="section-header">
+                <span class="section-badge">Metodología</span>
+                <h2 class="section-title">Fases del Despliegue</h2>
+                <p class="section-description">
+                    Un enfoque estructurado que combina control de versiones, análisis de plataformas 
+                    y automatización del despliegue para garantizar entregas confiables.
+                </p>
+            </div>
+
+            <div class="cards-grid">
+                <!-- Card 1: Git -->
+                <article class="card" data-card="1">
+                    <div class="card-glow"></div>
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none">
+                                <path d="M21.5 12.5L12 21L2.5 12.5L12 4L21.5 12.5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M12 21V12.5M12 12.5L21.5 12.5M12 12.5L2.5 12.5M12 12.5L12 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <div class="card-number">01</div>
+                    </div>
+                    <h3 class="card-title">Control de Versiones</h3>
+                    <p class="card-description">
+                        Implementación de Git como sistema de control de versiones distribuido, 
+                        con GitHub como repositorio remoto centralizado.
+                    </p>
+                    <div class="card-tags">
+                        <span class="tag">Git</span>
+                        <span class="tag">GitHub</span>
+                        <span class="tag">Version Control</span>
+                    </div>
+                    <button class="card-btn" data-modal-id="modal-git">
+                        Explorar
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M6 12L10 8L6 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </article>
+
+                <!-- Card 2: PaaS -->
+                <article class="card" data-card="2">
+                    <div class="card-glow"></div>
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none">
+                                <path d="M3 15C3 17.8284 3 19.2426 3.87868 20.1213C4.75736 21 6.17157 21 9 21H15C17.8284 21 19.2426 21 20.1213 20.1213C21 19.2426 21 17.8284 21 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M12 16V3M12 3L16 7M12 3L8 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <div class="card-number">02</div>
+                    </div>
+                    <h3 class="card-title">Plataforma como Servicio</h3>
+                    <p class="card-description">
+                        Análisis comparativo entre IaaS y PaaS. Selección de Render por su 
+                        experiencia de desarrollador superior y tier gratuito robusto.
+                    </p>
+                    <div class="card-tags">
+                        <span class="tag">PaaS</span>
+                        <span class="tag">Render</span>
+                        <span class="tag">Cloud Hosting</span>
+                        <span class="tag">SSL</span>
+                    </div>
+                    <button class="card-btn" data-modal-id="modal-paas">
+                        Explorar
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M6 12L10 8L6 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </article>
+
+                <!-- Card 3: CI/CD -->
+                <article class="card" data-card="3">
+                    <div class="card-glow"></div>
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none">
+                                <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke="currentColor" stroke-width="1.5"/>
+                                <path d="M12 16V12M12 8H12.01" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <div class="card-number">03</div>
+                    </div>
+                    <h3 class="card-title">Despliegue Continuo</h3>
+                    <p class="card-description">
+                        Configuración de pipelines de CI/CD que automatizan el proceso de construcción, 
+                        pruebas y despliegue ante cada commit.
+                    </p>
+                    <div class="card-tags">
+                        <span class="tag">CI/CD</span>
+                        <span class="tag">Automation</span>
+                        <span class="tag">DevOps</span>
+                    </div>
+                    <button class="card-btn" data-modal-id="modal-cd">
+                        Explorar
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M6 12L10 8L6 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </article>
+            </div>
+        </section>
+
+        <!-- Tech Stack Section -->
+        <section id="tecnologias" class="tech-section">
+            <div class="tech-content">
+                <div class="tech-info">
+                    <span class="section-badge">Stack Tecnológico</span>
+                    <h2 class="section-title">Herramientas Utilizadas</h2>
+                    <p class="section-description">
+                        Este proyecto utiliza tecnologías modernas y mejores prácticas de la industria 
+                        para garantizar un despliegue seguro, escalable y mantenible.
+                    </p>
+                    <button class="btn-primary" data-modal-id="modal-biblio">
+                        Ver Referencias Completas
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </div>
+                <div class="tech-grid">
+                    <div class="tech-item">
+                        <span class="tech-label">Frontend</span>
+                        <span class="tech-value">HTML5 · CSS3 · JavaScript ES6+</span>
+                    </div>
+                    <div class="tech-item">
+                        <span class="tech-label">Control de Versiones</span>
+                        <span class="tech-value">Git · GitHub</span>
+                    </div>
+                    <div class="tech-item">
+                        <span class="tech-label">Hosting</span>
+                        <span class="tech-value">Render · SSL Automático</span>
+                    </div>
+                    <div class="tech-item">
+                        <span class="tech-label">Metodología</span>
+                        <span class="tech-value">DevOps · CI/CD</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 Sebastián Arrieta · Trabajo de Postgrado UNIMINUTO</p>
+            <p class="footer-secondary">Ingeniería de Software · Despliegue de Aplicaciones Web</p>
+        </div>
+    </footer>
+
+    <!-- Modals -->
+    <div id="modal-git" class="modal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <div class="modal-header">
+                <div class="modal-icon">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+                        <path d="M21.5 12.5L12 21L2.5 12.5L12 4L21.5 12.5Z" stroke="currentColor" stroke-width="1.5"/>
+                    </svg>
+                </div>
+                <h2>Control de Versiones con Git</h2>
+            </div>
+            <div class="modal-body">
+                <p>Git es un sistema de control de versiones distribuido que permite rastrear cambios en el código fuente durante el desarrollo de software. Su arquitectura distribuida permite que cada desarrollador tenga una copia completa del historial del proyecto.</p>
+                
+                <h3>Ventajas Principales</h3>
+                <ul>
+                    <li><strong>Ramificación Eficiente:</strong> Permite crear ramas para desarrollar características de forma aislada sin afectar la rama principal.</li>
+                    <li><strong>Historial Completo:</strong> Cada cambio queda registrado con su autor, fecha y descripción.</li>
+                    <li><strong>Colaboración:</strong> Múltiples desarrolladores pueden trabajar simultáneamente en el mismo proyecto.</li>
+                    <li><strong>Reversión:</strong> Capacidad de revertir a estados anteriores del código si se detectan errores.</li>
+                </ul>
+
+                <h3>GitHub como Repositorio Remoto</h3>
+                <p>GitHub complementa Git al proporcionar un repositorio centralizado en la nube, además de herramientas para gestión de proyectos, revisión de código (Pull Requests), y automatización mediante GitHub Actions.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-paas" class="modal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <div class="modal-header">
+                <div class="modal-icon">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+                        <path d="M3 15C3 17.8284 3 19.2426 3.87868 20.1213C4.75736 21 6.17157 21 9 21H15C17.8284 21 19.2426 21 20.1213 20.1213C21 19.2426 21 17.8284 21 15" stroke="currentColor" stroke-width="1.5"/>
+                    </svg>
+                </div>
+                <h2>Plataforma como Servicio (PaaS)</h2>
+            </div>
+            <div class="modal-body">
+                <p>Las plataformas PaaS abstraen la complejidad de la infraestructura subyacente, permitiendo a los desarrolladores enfocarse en el código de la aplicación en lugar de la administración de servidores.</p>
+                
+                <h3>¿Por qué Render?</h3>
+                <ul>
+                    <li><strong>Despliegue Automático:</strong> Conexión directa con GitHub para despliegues automáticos en cada push.</li>
+                    <li><strong>SSL Gratuito:</strong> Certificados HTTPS automáticos y renovación sin configuración manual.</li>
+                    <li><strong>Tier Gratuito:</strong> Plan gratuito robusto ideal para proyectos académicos y personales.</li>
+                    <li><strong>Soporte Full-Stack:</strong> Capacidad para alojar frontend, backend y bases de datos en una sola plataforma.</li>
+                    <li><strong>Escalabilidad:</strong> Fácil escalado de recursos conforme crece el tráfico.</li>
+                </ul>
+
+                <h3>Comparativa: IaaS vs PaaS</h3>
+                <p>Mientras que IaaS (como DigitalOcean) ofrece máximo control sobre la infraestructura, requiere configuración y mantenimiento manual. PaaS simplifica drásticamente el proceso de despliegue a cambio de menos control granular.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-cd" class="modal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <div class="modal-header">
+                <div class="modal-icon">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+                        <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke="currentColor" stroke-width="1.5"/>
+                    </svg>
+                </div>
+                <h2>Despliegue Continuo (CD)</h2>
+            </div>
+            <div class="modal-body">
+                <p>El despliegue continuo es una práctica de ingeniería de software donde los cambios de código se construyen, prueban y liberan automáticamente a producción sin intervención manual.</p>
+                
+                <h3>Beneficios del CI/CD</h3>
+                <ul>
+                    <li><strong>Reducción de Errores:</strong> La automatización elimina errores humanos en el proceso de despliegue.</li>
+                    <li><strong>Entregas Rápidas:</strong> Nuevas características llegan a producción en minutos, no días.</li>
+                    <li><strong>Feedback Inmediato:</strong> Los desarrolladores reciben retroalimentación instantánea sobre sus cambios.</li>
+                    <li><strong>Rollback Fácil:</strong> Si algo falla, es sencillo revertir a la versión anterior.</li>
+                </ul>
+
+                <h3>Implementación en Render</h3>
+                <p>Render observa la rama principal del repositorio. Cada commit o pull request fusionado desencadena automáticamente un nuevo build y despliegue, manteniendo la aplicación siempre actualizada.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-biblio" class="modal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <div class="modal-header">
+                <div class="modal-icon">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+                        <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" stroke="currentColor" stroke-width="1.5"/>
+                        <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" stroke="currentColor" stroke-width="1.5"/>
+                    </svg>
+                </div>
+                <h2>Bibliografía (APA 7ª Edición)</h2>
+            </div>
+            <div class="modal-body bibliography">
+                <p>ESIC. (2023, 3 de julio). <em>Despliegue de aplicaciones web: en qué consiste.</em> ESIC. https://www.esic.edu/rethink/tecnologia/despliegue-de-aplicaciones-web</p>
+                
+                <p>GetDeploying. (2025, 20 de marzo). <em>DigitalOcean vs Vercel.</em> getdeploying.com. https://getdeploying.com/compare/digitalocean-vs-vercel</p>
+                
+                <p>Render. (s.f.). <em>Static Sites.</em> Render. Recuperado el 17 de noviembre de 2025, de https://render.com/docs/static-sites</p>
+                
+                <p>Sánchez, J. J. (s.f.). <em>Introducción al despliegue de aplicaciones web.</em> Josejuansanchez.org. Recuperado el 17 de noviembre de 2025, de https://josejuansanchez.org/introduccion-al-despliegue-de-aplicaciones-web/</p>
+                
+                <p>Spendflo. (2025, 23 de marzo). <em>DigitalOcean pricing: Plans, features, and cost-saving.</em> Spendflo. https://www.spendflo.com/blog/digitalocean-pricing</p>
+                
+                <p>Vercel. (s.f.). <em>Working with SSL certificates.</em> Vercel. Recuperado el 17 de noviembre de 2025, de https://vercel.com/docs/security/ssl-certificates</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
